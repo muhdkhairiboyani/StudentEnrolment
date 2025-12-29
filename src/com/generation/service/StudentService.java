@@ -47,8 +47,8 @@ public class StudentService {
     }
 
     public void showSummary() {
-        //TODO implement
-        //Show the student details and the enrolled courses
+        // DONE
+        // Show the student details and the enrolled courses
 
         System.out.println("Enrolled Students");
 
@@ -82,7 +82,7 @@ public class StudentService {
         }
     }
 
-    // TODO - gradeStudent
+    // DONE - gradeStudent
 
     public void gradeStudent(String studentId, Course course) {
 

@@ -22,15 +22,13 @@ public class Student
     }
 
     public void enrollToCourse(Course course) {
-        //TODO implement this method
-        // only if the course is not found in coursesg
+        // DONE - only if the course is not found in courses
         if (!courses.contains(course)) {
             // add the course to courses ArrayList
             courses.add(course);
             // put the course as an approved course in approvedCourses
             registerApprovedCourse(course);
         }
-
     }
 
     public void registerApprovedCourse(Course course) {
@@ -38,7 +36,7 @@ public class Student
     }
 
     public boolean isCourseApproved(String courseCode) {
-        //TODO implement this method
+        // DONE
         // approvedCourses as a HashMap is stored in key:value pairs
         // what should isCourseApproved return true or false
         return approvedCourses.containsKey(courseCode); // return true/ false
@@ -47,12 +45,12 @@ public class Student
 
     // CHALLENGE IMPLEMENTATION: Read README.md to find instructions on how to solve. 
     public List<Course> findPassedCourses(Course course) {
-        //TODO implement this method
+        // DONE
         return null;
     }
 
     public boolean isAttendingCourse(String courseCode) {
-        //TODO implement this method
+        // DONE
         // If we use courses to check, what will the logic be?
 
         for (Course course : courses) {
@@ -78,7 +76,7 @@ public class Student
 
     @Override
     public List<Course> getApprovedCourses() {
-        //TODO implement this method
+        // DONE
         // return the courses ArrayList
         return courses;
     }

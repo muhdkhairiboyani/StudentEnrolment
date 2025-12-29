@@ -52,7 +52,7 @@ public class PrinterHelper
         boolean dateValidated = false;
 
         // DONE - Check if brithDAte is a VALID birthDate
-        // birthDAte must not be in the future
+        // validate that birthDAte must not be in the future
         do {
             try {
                 birthDate = formatter.parse(scanner.next());
